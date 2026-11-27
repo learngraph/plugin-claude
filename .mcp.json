@@ -2,7 +2,7 @@
   "mcpServers": {
     "learngraph": {
       "type": "http",
-      "url": "https://app.learngraph.org/service-mcp/v1/public/mcp",
+      "url": "${user_config.mcp_url}",
       "oauth": {
         "clientId": "learngraph-mcp",
         "scopes": "openid profile email organization offline_access"

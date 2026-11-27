@@ -1,8 +1,20 @@
 {
   "name": "learngraph",
   "displayName": "LearnGraph",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "LearnGraph tools for the signed-in user, through the public MCP door.",
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "LearnGraph door",
+      "description": "Production is the default. Pick staging only to test before a production release.",
+      "options": [
+        "https://app.learngraph.org/service-mcp/v1/public/mcp",
+        "https://stg.learngraph.org/service-mcp/v1/public/mcp"
+      ],
+      "default": "https://app.learngraph.org/service-mcp/v1/public/mcp"
+    }
+  },
   "author": {
     "name": "LearnGraph",
     "url": "https://learngraph.org"
