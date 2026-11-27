@@ -1,0 +1,12 @@
+{
+  "name": "learngraph",
+  "displayName": "LearnGraph",
+  "version": "1.0.0",
+  "description": "LearnGraph tools for the signed-in user, through the public MCP door.",
+  "author": {
+    "name": "LearnGraph",
+    "url": "https://learngraph.org"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/learngraph/plugin-claude"
+}
